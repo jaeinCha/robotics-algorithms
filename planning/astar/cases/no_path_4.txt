@@ -1,0 +1,8 @@
+% The goal is walled in, so there is no path.
+% connectivity: 4
+% cost: none
+S..#.
+...#.
+...#G
+...##
+.....

@@ -1,0 +1,8 @@
+% A single winding corridor.
+% connectivity: 4
+% cost: 22
+S#.....
+.#.###.
+.#.#G#.
+.#.#.#.
+...#...

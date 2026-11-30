@@ -1,0 +1,8 @@
+% Walls force a detour, 4-connected.
+% connectivity: 4
+% cost: 14
+S..#....
+.#.#.##.
+.#...#G.
+.####.#.
+........

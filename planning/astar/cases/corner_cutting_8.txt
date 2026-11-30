@@ -1,0 +1,6 @@
+% Start is boxed in diagonally. Cutting between the two walls is not allowed, so there is no path.
+% connectivity: 8
+% cost: none
+S#...
+#....
+....G
